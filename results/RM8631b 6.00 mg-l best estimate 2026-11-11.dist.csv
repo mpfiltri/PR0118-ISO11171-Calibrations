@@ -1,0 +1,8 @@
+# LPA-View reference distribution
+# RM 8631b at 6.00 mg/l, best estimate of 2026-11-11 from rig 206 batches 1102 and 1105 (two doses, equal weight)
+# Room-temperature 100 ml bottles only (bath 19-23 C), shaken and ultrasound-treated, five 10 ml counts by suction
+# Batch 1105: six certification bottles (day 1), plus four day-5 bottles at 4 um and from 14 um; batch 1102: four bottles (day 3 and day 8)
+# Left out: warm-bath bottles, the 5-13 um band of stored batch 1105 bottles, the rig online at 41 C
+# Values: particles/ml at or above size um(c) on unit 63010253 as calibrated on Partistan lot 40D; not a certified distribution
+size_um,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30
+count_per_ml,10026.5,6486.6,4384.0,3071.9,2090.5,1434.2,1021.7,745.6,556.6,432.5,346.6,277.7,230.2,195.2,167.4,142.2,120.1,100.6,84.8,70.1,57.4,46.8,38.7,32.3,26.8,22.1,19.1

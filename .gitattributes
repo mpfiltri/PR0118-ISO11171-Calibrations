@@ -1,0 +1,20 @@
+# Never convert line endings in these: a PDF written as plain ASCII looks like text to git,
+# and changing its line endings shifts the byte offsets its index relies on.
+*.pdf   binary
+*.xlsx  binary
+*.xlsm  binary
+*.xls   binary
+*.docx  binary
+*.odt   binary
+*.ods   binary
+*.png   binary
+*.jpg   binary
+*.zip   binary
+*.mdb   binary
+
+# Instrument files: text, but kept byte for byte (their CRLF line endings stay as written).
+*.lpacal -text
+*.lp2    -text
+*.lpa    binary
+*.lnk    binary
+*.pptx   binary
