@@ -1,0 +1,9 @@
+# LPA-View reference distribution
+# saved: 2026-12-01 11:46:58
+# material: MPUK-20261201
+# contaminant: RM 8631b lot 1126 (dosed and filled 2026-11-26) 7 mg/l
+# ISO 11171:2022 Annex F, 6 bottles analysed on LPA4 63010253, calibrated on SRM 2806e (primary), 2026-11-24; result: VERIFIED: 21 sizes certified
+# certified sizes, um(c): 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24
+# NOT certified (mean of the used bottles), um(c): 25 26 27 28 29 30
+size_um,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30
+count_per_ml,10938.8,7111.4,4878.8,3358.8,2334.5,1545.9,1117.7,821,603,477.1,375,301.7,247,207.1,169.2,144,115.5,92.3,77,63.9,51.3,41.7,34.1,28.1,21.8,17.5,13.9
